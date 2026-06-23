@@ -1,0 +1,424 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Segoe UI',sans-serif;
+background:linear-gradient(to bottom,#f8fbff,#eef4ff);
+color:#1e293b;
+line-height:1.6;
+}
+
+/* HEADER */
+
+.parent{
+position:sticky;
+top:0;
+z-index:1000;
+
+background:#0f172a;
+
+padding:16px 30px;
+
+box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+nav{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:24px;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-size:17px;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* HERO SECTION */
+
+.Main{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:35px;
+
+padding:40px 8%;
+
+flex-wrap:wrap;
+}
+
+.Main img{
+
+width:340px;
+
+height:340px;
+
+border-radius:50%;
+
+object-fit:cover;
+
+border:6px solid white;
+
+box-shadow:0 8px 25px rgba(0,0,0,.12);
+
+transition:.3s;
+}
+
+.Main img:hover{
+transform:scale(1.03);
+}
+
+.content{
+
+max-width:600px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+text-align:left;
+}
+
+.content h1{
+
+font-size:54px;
+
+color:#0f172a;
+
+margin-bottom:8px;
+}
+
+.role{
+
+font-size:24px;
+
+color:#2563eb;
+
+font-weight:600;
+
+margin-bottom:12px;
+}
+
+.content p{
+
+font-size:18px;
+
+color:#475569;
+}
+
+/* ALL SECTIONS */
+
+section{
+
+padding:25px 8%;
+}
+
+/* SECTION TITLE */
+
+.section-title{
+
+text-align:center;
+
+font-size:32px;
+
+color:#0f172a;
+
+margin-bottom:18px;
+}
+
+.section-title::after{
+
+content:"";
+
+display:block;
+
+width:70px;
+
+height:4px;
+
+background:#2563eb;
+
+margin:8px auto;
+
+border-radius:20px;
+}
+
+/* CARD */
+
+.card{
+
+background:white;
+
+padding:22px;
+
+border-radius:16px;
+
+box-shadow:0 5px 16px rgba(0,0,0,.08);
+
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+}
+
+/* SKILLS */
+
+.skills{
+
+display:flex;
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+gap:12px;
+}
+
+.skill{
+
+background:#2563eb;
+
+color:white;
+
+padding:10px 20px;
+
+border-radius:30px;
+
+font-weight:600;
+
+transition:.3s;
+}
+
+.skill:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-3px);
+}
+
+/* PROJECT */
+
+.project{
+
+padding:18px;
+
+background:#f8fbff;
+
+border-left:5px solid #2563eb;
+
+border-radius:10px;
+
+margin-bottom:12px;
+}
+
+.project h3{
+
+color:#2563eb;
+
+margin-bottom:8px;
+}
+
+/* ACHIEVEMENTS */
+
+.achievement{
+
+padding:18px;
+
+background:#f8fbff;
+
+border-left:5px solid #2563eb;
+
+border-radius:10px;
+
+margin-bottom:12px;
+}
+
+.achievement h3{
+
+color:#2563eb;
+
+margin-bottom:8px;
+}
+
+/* EDUCATION */
+
+.education-item{
+
+padding:18px;
+
+background:#f8fbff;
+
+border-radius:10px;
+
+margin-bottom:12px;
+}
+
+.education-item h3{
+
+color:#2563eb;
+
+margin-bottom:8px;
+}
+
+.education-item p{
+
+margin-bottom:4px;
+}
+
+hr{
+
+border:none;
+
+height:1px;
+
+background:#dbeafe;
+
+margin:12px 0;
+}
+
+/* RESUME */
+
+#resume { /* Added '#' here because it is an ID selector */
+    text-align: center;
+    padding: 40px 20px; /* Optional: Adds some nice spacing above and below the section */
+}
+
+.resume-btn {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: 600;
+    transition: .3s;
+    margin-top: 15px; /* Optional: Adds a little space between the heading and the button */
+}
+
+.resume-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* FOOTER */
+
+footer{
+
+background:#0f172a;
+
+color:white;
+
+text-align:center;
+
+padding:30px;
+}
+
+footer h2{
+
+margin-bottom:12px;
+}
+
+footer p{
+
+margin-bottom:6px;
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+.parent{
+padding:14px;
+}
+
+nav{
+gap:14px;
+}
+
+nav a{
+font-size:15px;
+}
+
+.Main{
+
+flex-direction:column;
+
+text-align:center;
+
+gap:22px;
+
+padding:30px 6%;
+}
+
+.Main img{
+
+width:240px;
+
+height:240px;
+}
+
+.content{
+
+text-align:center;
+}
+
+.content h1{
+
+font-size:40px;
+}
+
+.role{
+
+font-size:20px;
+}
+
+.content p{
+
+font-size:16px;
+}
+
+section{
+
+padding:22px 6%;
+}
+
+.section-title{
+
+font-size:28px;
+}
+
+.card{
+
+padding:18px;
+}
+
+.resume-btn{
+
+font-size:16px;
+
+padding:12px 22px;
+}
+
+}
